@@ -1,0 +1,6 @@
+{
+  "name": "Dawebna — مساحة التواصل والمجتمعات",
+  "description": "منصة Dawebna للتواصل الاجتماعي ومشاركة اللحظات والمنشورات والدوائر التفاعلية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
